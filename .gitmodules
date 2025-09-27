@@ -1,0 +1,3 @@
+[submodule "EDA-on-store-sales"]
+	path = EDA-on-store-sales
+	url = git@github.com:Mathavk1606/EDA-on-store-sales.git
